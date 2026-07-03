@@ -1,0 +1,6 @@
+venv/
+audio/*.wav
+audio/*.mp3
+transcripts/*.txt
+__pycache__/
+*.pyc
